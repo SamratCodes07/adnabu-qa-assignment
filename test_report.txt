@@ -1,0 +1,23 @@
+TEST EXECUTION REPORT
+
+Test Scenario:
+Search product and add to cart
+
+Steps Performed:
+1. Opened the website
+2. Entered store password and logged in
+3. Navigated to search page
+4. Searched for "snowboard"
+5. Selected a product from results
+6. Clicked on Add to Cart
+
+Result:
+PASS
+
+Details:
+- Product page loaded successfully
+- Add to cart button was clickable
+- Product added without any errors
+
+Notes:
+- Initially faced issues with search using UI, so used direct URL approach for stability

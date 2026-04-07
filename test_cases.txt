@@ -1,0 +1,25 @@
+TEST CASES
+
+1. Search with valid product
+Input: snowboard
+Expected: Products related to snowboard should be displayed
+
+2. Search with invalid product
+Input: random123
+Expected: No product results should be shown
+
+3. Search with empty input (edge case)
+Input: blank
+Expected: System should either show all products or handle it properly
+
+4. Add product to cart (valid case)
+Action: Select available product and add to cart
+Expected: Product should be added successfully
+
+5. Add unavailable product (negative)
+Action: Try adding out-of-stock item
+Expected: Add to cart should not work or show proper message
+
+6. Add same product multiple times (edge case)
+Action: Add same product again
+Expected: Quantity should increase or system should handle it correctly
